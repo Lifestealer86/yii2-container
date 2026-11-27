@@ -28,7 +28,7 @@ app/ - директория с исходным кодом проекта (по�
    YII_TEMPLATE=yiisoft/yii2-app-basic
    ```
 
-2. **Соберите и запустите контейнеры:**
+2. **Соберите и запустите контейнеры (в Linux меняем слово docker на podman):**
    ```bash
    docker-compose up -d --build
    ```
@@ -43,7 +43,7 @@ app/ - директория с исходным кодом проекта (по�
 * **Приложение (Yii2):** http://localhost:8080
 * **phpMyAdmin:** http://localhost:8081
 
-## Полезные команды
+## Полезные команды (в Linux меняем слово docker на podman)
 
 * **Запуск с автоотслеживанием изменений (`Dockerfile` и `composer.json`):**
   ```bash
